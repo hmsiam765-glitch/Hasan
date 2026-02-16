@@ -14,3 +14,9 @@ git add .
 git commit -m "Hello commit "
 
 git push -u origin main 
+
+git add . 
+
+git commit -m "Student commit "
+
+git push -u origin main 
